@@ -1,0 +1,89 @@
+/*
+ * EpiLab design tokens.
+ * Direction: a dark "instrument panel" — deep ink surfaces, hairline rules,
+ * monospaced readouts, a serif display face for a museum-label feel.
+ */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #0a101c;
+  --bg-sunken: #070c16;
+  --surface: #0f1726;
+  --surface-2: #141e30;
+  --surface-3: #1b2740;
+
+  /* Lines */
+  --line: rgba(160, 178, 206, 0.13);
+  --line-strong: rgba(160, 178, 206, 0.26);
+  --grid: rgba(160, 178, 206, 0.07);
+
+  /* Text */
+  --text: #e9eef6;
+  --text-muted: #adbbcf;
+  --text-faint: #92a1b8;
+
+  /* Brand: warm ivory used for primary actions and emphasis */
+  --ivory: #f3ead7;
+  --ivory-dim: #d9cfb9;
+  --on-ivory: #10151f;
+
+  /* Compartments (Okabe–Ito derived) */
+  --c-s: #56b4e9;
+  --c-i: #f0a52c;
+  --c-r: #2fbf91;
+  --c-s-soft: rgba(86, 180, 233, 0.16);
+  --c-i-soft: rgba(240, 165, 44, 0.16);
+  --c-r-soft: rgba(47, 191, 145, 0.16);
+
+  /* Scenario comparison colours (distinct from compartment colours) */
+  --scn-a: #f3ead7;
+  --scn-b: #b9a3ff;
+
+  --danger: #ff8f7a;
+  --focus: #ffd56b;
+
+  /* Type */
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'IBM Plex Serif', Georgia, 'Times New Roman', serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: clamp(1.6rem, 1.2rem + 1.2vw, 2.1rem);
+  --fs-3xl: clamp(2.1rem, 1.4rem + 2.4vw, 3.2rem);
+  --fs-display: clamp(2.6rem, 1.5rem + 4.4vw, 5rem);
+
+  /* Space (4px base) */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4.5rem;
+  --s-9: 6.5rem;
+
+  --radius-sm: 3px;
+  --radius: 6px;
+  --radius-lg: 10px;
+
+  --content-max: 1360px;
+  --prose-max: 68ch;
+  --header-h: 60px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 120ms;
+  --dur: 220ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+  }
+}
